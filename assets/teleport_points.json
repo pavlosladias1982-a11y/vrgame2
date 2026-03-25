@@ -1,0 +1,1893 @@
+{
+  "model": {
+    "src": "assets/egypt_chamber_model.glb",
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "start": {
+    "position": [
+      -2.45,
+      1.6,
+      8.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "settings": {
+    "dwellSeconds": 3,
+    "hotspotRadius": 0.07,
+    "label": "Teleport"
+  },
+  "hotspots": [
+    {
+      "id": "hotspot_001",
+      "position": [
+        -4.45,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_002",
+      "position": [
+        -3.9,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_003",
+      "position": [
+        -3.35,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_004",
+      "position": [
+        -2.8,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_005",
+      "position": [
+        -2.25,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_006",
+      "position": [
+        -1.7,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_007",
+      "position": [
+        -1.15,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_008",
+      "position": [
+        -0.6,
+        0.16,
+        -3.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_009",
+      "position": [
+        -4.45,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_010",
+      "position": [
+        -3.9,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_011",
+      "position": [
+        -3.35,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_012",
+      "position": [
+        -2.8,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_013",
+      "position": [
+        -2.25,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_014",
+      "position": [
+        -1.7,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_015",
+      "position": [
+        -1.15,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_016",
+      "position": [
+        -0.6,
+        0.16,
+        -2.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_017",
+      "position": [
+        -5.0,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_018",
+      "position": [
+        -4.45,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_019",
+      "position": [
+        -3.9,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_020",
+      "position": [
+        -3.35,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_021",
+      "position": [
+        -2.8,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_022",
+      "position": [
+        -2.25,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_023",
+      "position": [
+        -1.7,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_024",
+      "position": [
+        -1.15,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_025",
+      "position": [
+        -0.6,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_026",
+      "position": [
+        -0.05,
+        0.16,
+        -2.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_027",
+      "position": [
+        -5.0,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_028",
+      "position": [
+        -4.45,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_029",
+      "position": [
+        -3.9,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_030",
+      "position": [
+        -3.35,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_031",
+      "position": [
+        -2.8,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_032",
+      "position": [
+        -2.25,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_033",
+      "position": [
+        -1.7,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_034",
+      "position": [
+        -1.15,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_035",
+      "position": [
+        -0.6,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_036",
+      "position": [
+        -0.05,
+        0.16,
+        -1.55
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_037",
+      "position": [
+        -5.0,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_038",
+      "position": [
+        -4.45,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_039",
+      "position": [
+        -3.9,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_040",
+      "position": [
+        -3.35,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_041",
+      "position": [
+        -2.8,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_042",
+      "position": [
+        -2.25,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_043",
+      "position": [
+        -1.7,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_044",
+      "position": [
+        -1.15,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_045",
+      "position": [
+        -0.6,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_046",
+      "position": [
+        -0.05,
+        0.16,
+        -1.0
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_047",
+      "position": [
+        -5.0,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_048",
+      "position": [
+        -4.45,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_049",
+      "position": [
+        -3.9,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_050",
+      "position": [
+        -3.35,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_051",
+      "position": [
+        -2.8,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_052",
+      "position": [
+        -2.25,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_053",
+      "position": [
+        -1.7,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_054",
+      "position": [
+        -1.15,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_055",
+      "position": [
+        -0.6,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_056",
+      "position": [
+        -0.05,
+        0.16,
+        -0.45
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_057",
+      "position": [
+        -5.0,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_058",
+      "position": [
+        -4.45,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_059",
+      "position": [
+        -3.9,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_060",
+      "position": [
+        -3.35,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_061",
+      "position": [
+        -2.8,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_062",
+      "position": [
+        -2.25,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_063",
+      "position": [
+        -1.7,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_064",
+      "position": [
+        -1.15,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_065",
+      "position": [
+        -0.6,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_066",
+      "position": [
+        -0.05,
+        0.16,
+        0.1
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_067",
+      "position": [
+        -5.0,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_068",
+      "position": [
+        -4.45,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_069",
+      "position": [
+        -3.9,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_070",
+      "position": [
+        -3.35,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_071",
+      "position": [
+        -2.8,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_072",
+      "position": [
+        -2.25,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_073",
+      "position": [
+        -1.7,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_074",
+      "position": [
+        -1.15,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_075",
+      "position": [
+        -0.6,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_076",
+      "position": [
+        -0.05,
+        0.16,
+        0.65
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_077",
+      "position": [
+        -5.0,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_078",
+      "position": [
+        -4.45,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_079",
+      "position": [
+        -3.9,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_080",
+      "position": [
+        -3.35,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_081",
+      "position": [
+        -2.8,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_082",
+      "position": [
+        -2.25,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_083",
+      "position": [
+        -1.7,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_084",
+      "position": [
+        -1.15,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_085",
+      "position": [
+        -0.6,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_086",
+      "position": [
+        -0.05,
+        0.16,
+        1.2
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_087",
+      "position": [
+        -5.0,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_088",
+      "position": [
+        -4.45,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_089",
+      "position": [
+        -3.9,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_090",
+      "position": [
+        -3.35,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_091",
+      "position": [
+        -2.8,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_092",
+      "position": [
+        -2.25,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_093",
+      "position": [
+        -1.7,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_094",
+      "position": [
+        -1.15,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_095",
+      "position": [
+        -0.6,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_096",
+      "position": [
+        -0.05,
+        0.16,
+        1.75
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_097",
+      "position": [
+        -5.0,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_098",
+      "position": [
+        -4.45,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_099",
+      "position": [
+        -3.9,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_100",
+      "position": [
+        -3.35,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_101",
+      "position": [
+        -2.8,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_102",
+      "position": [
+        -2.25,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_103",
+      "position": [
+        -1.7,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_104",
+      "position": [
+        -1.15,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_105",
+      "position": [
+        -0.6,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_106",
+      "position": [
+        -0.05,
+        0.16,
+        2.3
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_107",
+      "position": [
+        -5.0,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_108",
+      "position": [
+        -4.45,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_109",
+      "position": [
+        -3.9,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_110",
+      "position": [
+        -3.35,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_111",
+      "position": [
+        -2.8,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_112",
+      "position": [
+        -2.25,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_113",
+      "position": [
+        -1.7,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_114",
+      "position": [
+        -1.15,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_115",
+      "position": [
+        -0.6,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_116",
+      "position": [
+        -0.05,
+        0.16,
+        2.85
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_117",
+      "position": [
+        -5.0,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_118",
+      "position": [
+        -4.45,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_119",
+      "position": [
+        -3.9,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_120",
+      "position": [
+        -3.35,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_121",
+      "position": [
+        -2.8,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_122",
+      "position": [
+        -2.25,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_123",
+      "position": [
+        -1.7,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_124",
+      "position": [
+        -1.15,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_125",
+      "position": [
+        -0.6,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_126",
+      "position": [
+        -0.05,
+        0.16,
+        3.4
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_127",
+      "position": [
+        -5.0,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_128",
+      "position": [
+        -4.45,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_129",
+      "position": [
+        -3.9,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_130",
+      "position": [
+        -3.35,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_131",
+      "position": [
+        -2.8,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_132",
+      "position": [
+        -2.25,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_133",
+      "position": [
+        -1.7,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_134",
+      "position": [
+        -1.15,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_135",
+      "position": [
+        -0.6,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_136",
+      "position": [
+        -0.05,
+        0.16,
+        3.95
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_137",
+      "position": [
+        -5.0,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_138",
+      "position": [
+        -4.45,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_139",
+      "position": [
+        -3.9,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_140",
+      "position": [
+        -3.35,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_141",
+      "position": [
+        -2.8,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_142",
+      "position": [
+        -2.25,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_143",
+      "position": [
+        -1.7,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_144",
+      "position": [
+        -1.15,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_145",
+      "position": [
+        -0.6,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_146",
+      "position": [
+        -0.05,
+        0.16,
+        4.5
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_147",
+      "position": [
+        -5.0,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_148",
+      "position": [
+        -4.45,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_149",
+      "position": [
+        -3.9,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_150",
+      "position": [
+        -3.35,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_151",
+      "position": [
+        -2.8,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_152",
+      "position": [
+        -2.25,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_153",
+      "position": [
+        -1.7,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_154",
+      "position": [
+        -1.15,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_155",
+      "position": [
+        -0.6,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_156",
+      "position": [
+        -0.05,
+        0.16,
+        5.05
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_157",
+      "position": [
+        -5.0,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_158",
+      "position": [
+        -4.45,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_159",
+      "position": [
+        -3.9,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_160",
+      "position": [
+        -3.35,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_161",
+      "position": [
+        -2.8,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_162",
+      "position": [
+        -2.25,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_163",
+      "position": [
+        -1.7,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_164",
+      "position": [
+        -1.15,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_165",
+      "position": [
+        -0.6,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_166",
+      "position": [
+        -0.05,
+        0.16,
+        5.6
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_167",
+      "position": [
+        -5.0,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_168",
+      "position": [
+        -4.45,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_169",
+      "position": [
+        -3.9,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_170",
+      "position": [
+        -3.35,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_171",
+      "position": [
+        -2.8,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_172",
+      "position": [
+        -2.25,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_173",
+      "position": [
+        -1.7,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_174",
+      "position": [
+        -1.15,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_175",
+      "position": [
+        -0.6,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_176",
+      "position": [
+        -0.05,
+        0.16,
+        6.15
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_177",
+      "position": [
+        -5.0,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_178",
+      "position": [
+        -4.45,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_179",
+      "position": [
+        -3.9,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_180",
+      "position": [
+        -3.35,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_181",
+      "position": [
+        -2.8,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_182",
+      "position": [
+        -2.25,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_183",
+      "position": [
+        -1.7,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_184",
+      "position": [
+        -1.15,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_185",
+      "position": [
+        -0.6,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_186",
+      "position": [
+        -0.05,
+        0.16,
+        6.7
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_187",
+      "position": [
+        -5.0,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_188",
+      "position": [
+        -4.45,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_189",
+      "position": [
+        -3.9,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_190",
+      "position": [
+        -3.35,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_191",
+      "position": [
+        -2.8,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_192",
+      "position": [
+        -2.25,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_193",
+      "position": [
+        -1.7,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_194",
+      "position": [
+        -1.15,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_195",
+      "position": [
+        -0.6,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_196",
+      "position": [
+        -0.05,
+        0.16,
+        7.25
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_197",
+      "position": [
+        -5.0,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_198",
+      "position": [
+        -4.45,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_199",
+      "position": [
+        -3.9,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_200",
+      "position": [
+        -3.35,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_201",
+      "position": [
+        -2.8,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_202",
+      "position": [
+        -2.25,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_203",
+      "position": [
+        -1.7,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_204",
+      "position": [
+        -1.15,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_205",
+      "position": [
+        -0.6,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    },
+    {
+      "id": "hotspot_206",
+      "position": [
+        -0.05,
+        0.16,
+        7.8
+      ],
+      "radius": 0.07
+    }
+  ]
+}

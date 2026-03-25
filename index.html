@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Egypt Chamber VR Tour</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; font-family: Arial, sans-serif; }
+    .overlay {
+      position: fixed; left: 12px; right: 12px; top: 12px; z-index: 10;
+      color: white; background: rgba(0,0,0,.45); padding: 10px 12px;
+      border-radius: 10px; line-height: 1.4; font-size: 14px; backdrop-filter: blur(4px);
+    }
+    .overlay b { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <b>VR περιήγηση</b><br>
+    Κοίταξε ένα hotspot στο δάπεδο για 3 δευτερόλεπτα για teleport.<br>
+    Σε κινητό/desktop μπορείς και με tap ή click. Σε VR πάτησε <b>Enter VR</b>.
+  </div>
+
+  <a-scene renderer="colorManagement: true; physicallyCorrectLights: true" background="color: #000" vr-mode-ui="enabled: true" device-orientation-permission-ui="enabled: true">
+    <a-assets>
+      <a-asset-item id="chamberModel" src="assets/egypt_chamber_model.glb"></a-asset-item>
+    </a-assets>
+
+    <a-entity id="rig" position="-2.45 1.60 8.0" rotation="0 0 0">
+      <a-entity id="camera" camera look-controls position="0 0 0">
+        <a-entity id="gazeCursor"
+          cursor="fuse: true; fuseTimeout: 3000"
+          raycaster="objects: .clickable; far: 30; interval: 50"
+          position="0 0 -1"
+          geometry="primitive: ring; radiusInner: 0.008; radiusOuter: 0.014"
+          material="color: white; shader: flat; opacity: 0.95"
+          animation__fusing="property: scale; startEvents: fusing; dur: 3000; from: 1 1 1; to: 0.2 0.2 0.2"
+          animation__reset="property: scale; startEvents: mouseleave; dur: 150; to: 1 1 1">
+        </a-entity>
+      </a-entity>
+    </a-entity>
+
+    <a-entity light="type: ambient; intensity: 1.0"></a-entity>
+    <a-entity light="type: directional; intensity: 0.6" position="1 3 2"></a-entity>
+
+    <a-entity id="modelRoot" gltf-model="#chamberModel" scale="0.001 0.001 0.001" position="0 0 0"></a-entity>
+    <a-entity id="hotspotRoot"></a-entity>
+  </a-scene>
+
+  <script>
+    const DEFAULTS = {
+      color: '#7dd3fc',
+      opacity: 0.38,
+      radius: 0.045,
+      y: 0.12,
+      dwellMs: 3000
+    };
+
+    function teleportTo(position) {
+      const rig = document.getElementById('rig');
+      rig.setAttribute('position', `${position[0]} 1.6 ${position[2]}`);
+    }
+
+    function attachTeleportEvents(el, position) {
+      const go = () => teleportTo(position);
+      el.addEventListener('click', go);
+      el.addEventListener('mousedown', go);
+      el.addEventListener('mouseup', go);
+    }
+
+    function createHotspot(root, item) {
+      const pos = [item.position[0], typeof item.position[1] === 'number' ? item.position[1] : DEFAULTS.y, item.position[2]];
+      const radius = item.radius || DEFAULTS.radius;
+
+      const disc = document.createElement('a-circle');
+      disc.setAttribute('position', pos.join(' '));
+      disc.setAttribute('rotation', '-90 0 0');
+      disc.setAttribute('radius', radius);
+      disc.setAttribute('class', 'clickable');
+      disc.setAttribute('material', `color: ${DEFAULTS.color}; opacity: ${DEFAULTS.opacity}; shader: flat; side: double; depthTest: false`);
+
+      const ring = document.createElement('a-ring');
+      ring.setAttribute('position', `${pos[0]} ${pos[1] + 0.002} ${pos[2]}`);
+      ring.setAttribute('rotation', '-90 0 0');
+      ring.setAttribute('radius-inner', (radius + 0.009).toFixed(3));
+      ring.setAttribute('radius-outer', (radius + 0.017).toFixed(3));
+      ring.setAttribute('class', 'clickable');
+      ring.setAttribute('material', 'color: white; opacity: 0.85; shader: flat; side: double; depthTest: false');
+
+      attachTeleportEvents(disc, pos);
+      attachTeleportEvents(ring, pos);
+
+      root.appendChild(disc);
+      root.appendChild(ring);
+    }
+
+    fetch('assets/teleport_points.json')
+      .then(r => r.json())
+      .then(data => {
+        const root = document.getElementById('hotspotRoot');
+        const rig = document.getElementById('rig');
+        const cursor = document.getElementById('gazeCursor');
+        const dwellMs = ((data.settings && data.settings.dwellSeconds) ? data.settings.dwellSeconds : 3) * 1000;
+        cursor.setAttribute('cursor', `fuse: true; fuseTimeout: ${dwellMs}`);
+
+        if (data.start && data.start.position) {
+          rig.setAttribute('position', data.start.position.join(' '));
+        }
+        (data.hotspots || []).forEach(item => {
+          if (item.position && item.position.length >= 3) createHotspot(root, item);
+        });
+      })
+      .catch(err => {
+        console.error(err);
+        alert('Δεν φορτώθηκαν τα αρχεία teleport. Ανέβασε μαζί το index.html και ολόκληρο τον φάκελο assets.');
+      });
+  </script>
+</body>
+</html>
